@@ -1,0 +1,300 @@
+Disease,Description
+Fungal infection,Fungal infection is a skin condition caused by fungi that grow in warm moist areas,Skin
+Allergy,Allergy is an immune system reaction to foreign substances,Immune
+GERD,GERD is a digestive disorder caused by acid reflux into the esophagus,Digestive
+Chronic cholestasis,Chronic cholestasis is reduced bile flow from the liver,Liver
+Drug reaction,Drug reaction is an adverse response of the body to medication,Immune
+Peptic ulcer disease,Peptic ulcer disease causes sores in stomach lining,Digestive
+AIDS,AIDS is an advanced stage of HIV that damages the immune system,Infectious
+Diabetes,Diabetes is a disorder affecting blood sugar regulation,Endocrine
+Gastroenteritis,Gastroenteritis is inflammation of stomach and intestines,Infectious
+Bronchial asthma,Bronchial asthma causes airway inflammation and breathing difficulty,Respiratory
+Hypertension,Hypertension is persistently high blood pressure,Cardiovascular
+Migraine,Migraine is a severe recurring headache disorder,Neurological
+Cervical spondylosis,Cervical spondylosis is degeneration of neck vertebrae,Musculoskeletal
+Paralysis brain hemorrhage,Brain hemorrhage paralysis results from bleeding in brain,Neurological
+Jaundice,Jaundice causes yellowing of skin due to liver dysfunction,Liver
+Malaria,Malaria is a mosquito borne parasitic disease,Infectious
+Chicken pox,Chicken pox is a viral infection causing itchy rash,Infectious
+Dengue,Dengue is a mosquito borne viral disease,Infectious
+Typhoid,Typhoid is bacterial infection from contaminated food,Infectious
+Hepatitis A,Hepatitis A is viral liver infection,Liver
+Hepatitis B,Hepatitis B is chronic viral liver disease,Liver
+Hepatitis C,Hepatitis C causes liver inflammation,Liver
+Hepatitis D,Hepatitis D is severe liver infection,Liver
+Hepatitis E,Hepatitis E is waterborne liver infection,Liver
+Alcoholic hepatitis,Alcoholic hepatitis is liver inflammation from alcohol,Liver
+Tuberculosis,Tuberculosis is bacterial lung infection,Infectious
+Common cold,Common cold is viral respiratory infection,Respiratory
+Pneumonia,Pneumonia is lung infection causing inflammation,Respiratory
+Hemorrhoids,Hemorrhoids are swollen veins in rectum,Digestive
+Heart attack,Heart attack occurs due to blocked blood flow to heart,Cardiovascular
+Varicose veins,Varicose veins are enlarged twisted veins,Cardiovascular
+Hypothyroidism,Hypothyroidism is low thyroid hormone production,Endocrine
+Hyperthyroidism,Hyperthyroidism is excess thyroid hormone production,Endocrine
+Hypoglycemia,Hypoglycemia is low blood sugar condition,Endocrine
+Osteoarthritis,Osteoarthritis is degenerative joint disease,Musculoskeletal
+Arthritis,Arthritis is inflammation of joints,Musculoskeletal
+Vertigo,Vertigo causes spinning sensation,Neurological
+Acne,Acne is skin condition causing pimples,Skin
+Urinary tract infection,UTI is infection of urinary system,Urinary
+Psoriasis,Psoriasis is autoimmune skin disorder,Skin
+Impetigo,Impetigo is contagious bacterial skin infection,Skin
+Anemia,Anemia is deficiency of red blood cells,Blood
+Appendicitis,Appendicitis is inflammation of appendix,Digestive
+Eczema,Eczema causes itchy skin inflammation,Skin
+Epilepsy,Epilepsy causes recurrent seizures,Neurological
+Obesity,Obesity is excessive body fat condition,Metabolic
+Parkinson disease,Parkinson disease affects movement,Neurological
+Alzheimer disease,Alzheimer disease causes memory loss,Neurological
+Stroke,Stroke occurs from interrupted brain blood flow,Neurological
+Kidney stones,Kidney stones are mineral deposits in kidney,Urinary
+Chronic kidney disease,Chronic kidney disease reduces kidney function,Urinary
+Liver cirrhosis,Liver cirrhosis causes liver scarring,Liver
+Pancreatitis,Pancreatitis is inflammation of pancreas,Digestive
+Sinusitis,Sinusitis is inflammation of sinus cavities,Respiratory
+Conjunctivitis,Conjunctivitis is eye inflammation,Eye
+Otitis media,Otitis media is middle ear infection,Ear
+Polio,Polio is viral disease causing paralysis,Infectious
+Rabies,Rabies affects nervous system after animal bite,Infectious
+Measles,Measles is contagious viral disease,Infectious
+Mumps,Mumps causes swelling of salivary glands,Infectious
+Rubella,Rubella is viral rash disease,Infectious
+Whooping cough,Whooping cough causes severe coughing,Respiratory
+Cholera,Cholera causes severe diarrhea,Infectious
+Leprosy,Leprosy affects skin and nerves,Infectious
+Glaucoma,Glaucoma damages optic nerve,Eye
+Cataract,Cataract clouds eye lens,Eye
+Endometriosis,Endometriosis is growth of uterine tissue outside uterus,Reproductive
+PCOS,PCOS is hormonal disorder in women,Endocrine
+Infertility,Infertility is inability to conceive,Reproductive
+Erectile dysfunction,Erectile dysfunction affects male sexual function,Reproductive
+Gout,Gout is uric acid joint disease,Musculoskeletal
+Scoliosis,Scoliosis is abnormal spinal curvature,Musculoskeletal
+Fibromyalgia,Fibromyalgia causes widespread pain,Musculoskeletal
+Sepsis,Sepsis is severe body response to infection,Infectious
+Blood cancer,Blood cancer affects blood cells,Cancer
+Skin cancer,Skin cancer is abnormal skin cell growth,Cancer
+Lung cancer,Lung cancer affects lung tissues,Cancer
+Colon cancer,Colon cancer develops in large intestine,Cancer
+Breast cancer,Breast cancer affects breast tissue,Cancer
+Prostate cancer,Prostate cancer affects prostate gland,Cancer
+Bronchitis,Bronchitis is inflammation of bronchial tubes,Respiratory
+Emphysema,Emphysema damages lung air sacs,Respiratory
+COPD,COPD causes chronic breathing problems,Respiratory
+Tonsillitis,Tonsillitis is inflammation of tonsils,Respiratory
+Laryngitis,Laryngitis causes voice box inflammation,Respiratory
+Pharyngitis,Pharyngitis is throat inflammation,Respiratory
+Food poisoning,Food poisoning occurs from contaminated food,Digestive
+Constipation,Constipation causes difficult bowel movement,Digestive
+Diarrhea,Diarrhea causes loose stools,Digestive
+Irritable bowel syndrome,IBS affects digestive function,Digestive
+Crohn disease,Crohn disease causes intestinal inflammation,Digestive
+Ulcerative colitis,Ulcerative colitis causes colon ulcers,Digestive
+Gallstones,Gallstones form in gallbladder,Digestive
+Fatty liver disease,Fatty liver involves fat accumulation in liver,Liver
+Cystitis,Cystitis is bladder inflammation,Urinary
+Nephritis,Nephritis is kidney inflammation,Urinary
+Insomnia,Insomnia is sleep disorder,Sleep
+Sleep apnea,Sleep apnea causes breathing interruption,Sleep
+Depression,Depression causes persistent sadness,Mental Health
+Anxiety disorder,Anxiety disorder causes excessive worry,Mental Health
+Bipolar disorder,Bipolar disorder causes mood swings,Mental Health
+Schizophrenia,Schizophrenia affects thinking and behavior,Mental Health
+Autism spectrum disorder,Autism affects communication and behavior,Developmental
+ADHD,ADHD affects attention and behavior,Neurological
+Rickets,Rickets is bone weakness caused by vitamin D deficiency,Musculoskeletal
+Scurvy,Scurvy is vitamin C deficiency causing bleeding gums,Nutritional
+Osteoporosis,Osteoporosis weakens bones making them fragile,Musculoskeletal
+Bone fracture,Bone fracture is a break in bone,Musculoskeletal
+Sprain,Sprain is ligament injury from overstretching,Musculoskeletal
+Tendonitis,Tendonitis is inflammation of tendon,Musculoskeletal
+Carpal tunnel syndrome,Carpal tunnel syndrome causes hand numbness,Neurological
+Multiple sclerosis,Multiple sclerosis damages nerve coverings,Neurological
+Meningitis,Meningitis is inflammation of brain membranes,Neurological
+Encephalitis,Encephalitis is brain inflammation,Neurological
+Diphtheria,Diphtheria is bacterial throat infection,Infectious
+Tetanus,Tetanus causes muscle stiffness from bacterial toxin,Infectious
+Yellow fever,Yellow fever is mosquito borne viral disease,Infectious
+Zika virus infection,Zika virus causes fever and rash,Infectious
+Ebola,Ebola causes severe bleeding fever,Infectious
+Huntington disease,Huntington disease is genetic brain disorder,Genetic
+Cushing syndrome,Cushing syndrome results from excess cortisol,Endocrine
+Addison disease,Addison disease causes adrenal hormone deficiency,Endocrine
+Goiter,Goiter is thyroid gland enlargement,Endocrine
+Thalassemia,Thalassemia is inherited blood disorder,Blood
+Hemophilia,Hemophilia prevents normal blood clotting,Genetic
+Leukemia,Leukemia is cancer of blood forming tissues,Cancer
+Lymphoma,Lymphoma is cancer of lymphatic system,Cancer
+Ankylosing spondylitis,Ankylosing spondylitis causes spinal inflammation,Musculoskeletal
+Bursitis,Bursitis is inflammation of joint sacs,Musculoskeletal
+Plantar fasciitis,Plantar fasciitis causes heel pain,Musculoskeletal
+Frozen shoulder,Frozen shoulder causes joint stiffness,Musculoskeletal
+Bell palsy,Bell palsy causes facial muscle weakness,Neurological
+Guillain Barre syndrome,Guillain Barre syndrome damages nerves,Neurological
+Tourette syndrome,Tourette syndrome causes repetitive tics,Neurological
+Dyslexia,Dyslexia affects reading ability,Developmental
+Celiac disease,Celiac disease is gluten triggered autoimmune disorder,Immune
+Lactose intolerance,Lactose intolerance causes digestive problems,Digestive
+Heat stroke,Heat stroke occurs due to overheating,Environmental
+Hypothermia,Hypothermia is dangerously low body temperature,Environmental
+Motion sickness,Motion sickness causes nausea during travel,Neurological
+Altitude sickness,Altitude sickness occurs at high altitude,Environmental
+Carbon monoxide poisoning,Carbon monoxide poisoning reduces oxygen delivery,Toxicology
+Lead poisoning,Lead poisoning damages organs,Toxicology
+Radiation sickness,Radiation sickness results from radiation exposure,Toxicology
+Sunburn,Sunburn damages skin from UV exposure,Skin
+Alopecia,Alopecia causes hair loss,Skin
+Dandruff,Dandruff causes scalp flaking,Skin
+Hives,Hives are allergic skin welts,Skin
+Vitiligo,Vitiligo causes loss of skin pigment,Skin
+Warts,Warts are viral skin growths,Skin
+Ringworm,Ringworm is fungal skin infection,Skin
+Boils,Boils are pus filled skin infections,Skin
+Cellulitis,Cellulitis is bacterial skin infection,Skin
+Abscess,Abscess is localized pus collection,Skin
+Trichomoniasis,Trichomoniasis is parasitic infection,Infectious
+Syphilis,Syphilis is bacterial sexually transmitted disease,Infectious
+Gonorrhea,Gonorrhea is bacterial reproductive infection,Infectious
+Chlamydia,Chlamydia is common sexually transmitted infection,Infectious
+Genital herpes,Genital herpes is viral infection causing sores,Infectious
+HPV infection,HPV infection causes warts and cancer risk,Infectious
+Testicular cancer,Testicular cancer affects testicles,Cancer
+Ovarian cancer,Ovarian cancer affects ovaries,Cancer
+Cervical cancer,Cervical cancer affects cervix,Cancer
+Pancreatic cancer,Pancreatic cancer affects pancreas,Cancer
+Brain tumor,Brain tumor is abnormal brain cell growth,Cancer
+Throat cancer,Throat cancer affects throat tissues,Cancer
+Bladder cancer,Bladder cancer affects urinary bladder,Cancer
+Kidney cancer,Kidney cancer affects kidney cells,Cancer
+Melanoma,Melanoma is aggressive skin cancer,Cancer
+Basal cell carcinoma,Basal cell carcinoma is skin cancer,Cancer
+Squamous cell carcinoma,Squamous cell carcinoma affects skin cells,Cancer
+Retinopathy,Retinopathy damages retina,Eye
+Macular degeneration,Macular degeneration causes vision loss,Eye
+Dry eye syndrome,Dry eye syndrome reduces tear production,Eye
+Astigmatism,Astigmatism causes blurred vision,Eye
+Myopia,Myopia causes near sightedness,Eye
+Hyperopia,Hyperopia causes far sightedness,Eye
+Presbyopia,Presbyopia reduces near vision with age,Eye
+Labyrinthitis,Labyrinthitis causes inner ear inflammation,Ear
+Meniere disease,Meniere disease causes vertigo,Ear
+Hearing loss,Hearing loss reduces hearing ability,Ear
+Tinnitus,Tinnitus causes ringing in ears,Ear
+Otitis externa,Otitis externa is outer ear infection,Ear
+Nasal polyps,Nasal polyps are soft growths in nose,Respiratory
+Deviated septum,Deviated septum affects nasal airflow,Respiratory
+Pulmonary fibrosis,Pulmonary fibrosis scars lung tissue,Respiratory
+Pulmonary embolism,Pulmonary embolism blocks lung arteries,Cardiovascular
+Pleural effusion,Pleural effusion is fluid around lungs,Respiratory
+Angina,Angina causes chest pain from reduced blood flow,Cardiovascular
+Atherosclerosis,Atherosclerosis hardens arteries,Cardiovascular
+Arrhythmia,Arrhythmia is irregular heartbeat,Cardiovascular
+Cardiomyopathy,Cardiomyopathy weakens heart muscle,Cardiovascular
+Heart failure,Heart failure reduces heart pumping ability,Cardiovascular
+Pericarditis,Pericarditis is heart lining inflammation,Cardiovascular
+Endocarditis,Endocarditis infects heart lining,Cardiovascular
+Rheumatic fever,Rheumatic fever damages heart valves,Cardiovascular
+Peripheral artery disease,Peripheral artery disease reduces limb blood flow,Cardiovascular
+Deep vein thrombosis,DVT forms blood clots in veins,Cardiovascular
+Varicocele,Varicocele enlarges scrotal veins,Reproductive
+Hydrocele,Hydrocele causes fluid around testicle,Reproductive
+Pelvic inflammatory disease,PID infects female reproductive organs,Reproductive
+Vaginitis,Vaginitis causes vaginal inflammation,Reproductive
+Amenorrhea,Amenorrhea is absence of menstruation,Reproductive
+Dysmenorrhea,Dysmenorrhea causes painful menstruation,Reproductive
+Premenstrual syndrome,Premenstrual syndrome causes physical and emotional symptoms before menstruation,Reproductive
+Endometrial cancer,Endometrial cancer affects uterine lining,Cancer
+Placenta previa,Placenta previa blocks cervix during pregnancy,Pregnancy
+Ectopic pregnancy,Ectopic pregnancy occurs outside uterus,Pregnancy
+Gestational diabetes,Gestational diabetes develops during pregnancy,Endocrine
+Preeclampsia,Preeclampsia causes high blood pressure during pregnancy,Pregnancy
+Postpartum depression,Postpartum depression occurs after childbirth,Mental Health
+Down syndrome,Down syndrome is genetic chromosomal disorder,Genetic
+Turner syndrome,Turner syndrome affects female development,Genetic
+Klinefelter syndrome,Klinefelter syndrome affects male development,Genetic
+Cystic fibrosis,Cystic fibrosis affects lungs and digestion,Genetic
+Sickle cell anemia,Sickle cell anemia causes abnormal red blood cells,Genetic
+Phenylketonuria,Phenylketonuria is metabolic genetic disorder,Genetic
+Marfan syndrome,Marfan syndrome affects connective tissue,Genetic
+Wilson disease,Wilson disease causes copper accumulation,Genetic
+Hemochromatosis,Hemochromatosis causes iron overload,Genetic
+Muscular dystrophy,Muscular dystrophy causes muscle degeneration,Genetic
+Duchenne muscular dystrophy,Duchenne muscular dystrophy causes severe muscle weakness,Genetic
+Becker muscular dystrophy,Becker muscular dystrophy causes progressive muscle weakness,Genetic
+Amyotrophic lateral sclerosis,ALS causes nerve degeneration,Neurological
+Spina bifida,Spina bifida affects spinal cord development,Developmental
+Hydrocephalus,Hydrocephalus causes fluid buildup in brain,Neurological
+Cerebral palsy,Cerebral palsy affects movement and posture,Neurological
+Brain abscess,Brain abscess is pus collection in brain,Neurological
+Subarachnoid hemorrhage,Subarachnoid hemorrhage is bleeding in brain space,Neurological
+Transient ischemic attack,TIA is temporary stroke like attack,Neurological
+Neuralgia,Neuralgia causes nerve pain,Neurological
+Trigeminal neuralgia,Trigeminal neuralgia causes facial nerve pain,Neurological
+Peripheral neuropathy,Peripheral neuropathy damages peripheral nerves,Neurological
+Restless leg syndrome,Restless leg syndrome causes urge to move legs,Neurological
+Narcolepsy,Narcolepsy causes excessive daytime sleepiness,Sleep
+Night terrors,Night terrors cause sudden fear during sleep,Sleep
+Sleepwalking,Sleepwalking involves walking during sleep,Sleep
+Jet lag,Jet lag disrupts sleep cycle,Environmental
+Seasonal affective disorder,SAD causes seasonal depression,Mental Health
+Obsessive compulsive disorder,OCD causes repetitive thoughts,Mental Health
+Post traumatic stress disorder,PTSD results from traumatic events,Mental Health
+Panic disorder,Panic disorder causes sudden fear attacks,Mental Health
+Eating disorder,Eating disorders affect food behavior,Mental Health
+Anorexia nervosa,Anorexia nervosa causes restricted eating,Mental Health
+Bulimia nervosa,Bulimia nervosa causes binge eating,Mental Health
+Borderline personality disorder,BPD affects emotional regulation,Mental Health
+Antisocial personality disorder,ASPD causes disregard for others,Mental Health
+Schizoaffective disorder,Schizoaffective disorder combines mood and psychosis,Mental Health
+Somatoform disorder,Somatoform disorder causes physical symptoms from psychological factors,Mental Health
+Conversion disorder,Conversion disorder causes neurological symptoms without cause,Mental Health
+Delirium,Delirium causes confusion and reduced awareness,Neurological
+Dementia,Dementia causes memory decline,Neurological
+Vascular dementia,Vascular dementia results from reduced brain blood flow,Neurological
+Frontotemporal dementia,Frontotemporal dementia affects personality,Neurological
+Tension headache,Tension headache causes mild head pain,Neurological
+Cluster headache,Cluster headache causes severe head pain,Neurological
+Chronic fatigue syndrome,Chronic fatigue syndrome causes extreme tiredness,Immune
+Lyme disease,Lyme disease spreads by tick bite,Infectious
+Rocky mountain spotted fever,Rocky mountain spotted fever is tick borne infection,Infectious
+Plague,Plague is bacterial infectious disease,Infectious
+Anthrax,Anthrax is bacterial infection from spores,Infectious
+Botulism,Botulism is toxin caused paralysis,Infectious
+Brucellosis,Brucellosis spreads from animals,Infectious
+Leptospirosis,Leptospirosis spreads from animal urine,Infectious
+Tularemia,Tularemia is bacterial zoonotic disease,Infectious
+Hantavirus infection,Hantavirus spreads from rodents,Infectious
+Norovirus infection,Norovirus causes vomiting illness,Infectious
+Rotavirus infection,Rotavirus causes diarrhea in children,Infectious
+Adenovirus infection,Adenovirus causes respiratory illness,Infectious
+Cytomegalovirus infection,CMV causes viral infection,Infectious
+Mononucleosis,Mononucleosis causes fatigue and fever,Infectious
+Herpes simplex infection,Herpes simplex causes blisters,Infectious
+Shingles,Shingles causes painful skin rash,Infectious
+Smallpox,Smallpox is severe viral disease,Infectious
+Hand foot mouth disease,Hand foot mouth disease causes rash,Infectious
+Scarlet fever,Scarlet fever causes red rash,Infectious
+Rheumatoid arthritis,Rheumatoid arthritis is autoimmune joint disease,Immune
+Systemic lupus erythematosus,Lupus is autoimmune disorder,Immune
+Sjogren syndrome,Sjogren syndrome causes dry eyes and mouth,Immune
+Scleroderma,Scleroderma hardens skin and tissues,Immune
+Polymyositis,Polymyositis causes muscle inflammation,Immune
+Dermatomyositis,Dermatomyositis causes muscle weakness and rash,Immune
+Vasculitis,Vasculitis inflames blood vessels,Immune
+Sarcoidosis,Sarcoidosis causes inflammatory cell clusters,Immune
+Behcet disease,Behcet disease causes blood vessel inflammation,Immune
+Graves disease,Graves disease causes hyperthyroidism,Endocrine
+Hashimoto thyroiditis,Hashimoto thyroiditis causes hypothyroidism,Endocrine
+Thyroid cancer,Thyroid cancer affects thyroid gland,Cancer
+Pituitary tumor,Pituitary tumor affects hormone control,Cancer
+Acromegaly,Acromegaly causes abnormal growth,Endocrine
+Gigantism,Gigantism causes excessive height growth,Endocrine
+Diabetic neuropathy,Diabetic neuropathy damages nerves,Endocrine
+Diabetic retinopathy,Diabetic retinopathy damages retina,Eye
+Diabetic nephropathy,Diabetic nephropathy damages kidneys,Urinary
+Metabolic syndrome,Metabolic syndrome increases heart risk,Metabolic
+Hyperlipidemia,Hyperlipidemia increases blood fats,Metabolic
+Phenylalanine disorder,Phenylalanine disorder affects metabolism,Metabolic
+Maple syrup urine disease,Maple syrup urine disease is genetic metabolic disorder,Genetic
+Glycogen storage disease,Glycogen storage disease affects sugar storage,Genetic
